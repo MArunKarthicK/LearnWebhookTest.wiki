@@ -1,3 +1,3 @@
 Welcome to the LearnWebhookTest wiki!
 
-To Test Azure fuction
+To Test Azure function
